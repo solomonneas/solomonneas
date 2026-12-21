@@ -1,6 +1,6 @@
 ### Solomon Neas
 
-› Building [BrigadeStack](https://brigadestack.com): shared memory and tools for every coding agent you run.  
+› Building [BrigadeStack](https://github.com/escoffier-labs/brigadestack): shared memory and tools for every coding agent you run.  
 › Rust memory store, Rust code graph of what changed, and a verification evidence ledger built from real exit codes.  
 › Infrastructure and security engineer · M.S. Cyber Intel & Info Sec
 › [Projects](https://solomonneas.github.io/projects/) · [Writing](https://solomonneas.dev/blog) · [Paper](https://doi.org/10.5281/zenodo.25211395) · [Brigade blog](https://brigade.tools/blog) · [Consulting](https://scubedsystems.com)  
